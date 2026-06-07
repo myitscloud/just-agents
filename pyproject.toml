@@ -35,7 +35,7 @@ just-agents-router = "0.5.2"
 just-agents-examples = "0.5.2"
 
 [tool.poetry.group.dev.dependencies]
-pytest = ">=8.3.4"
+pytest = ">=9.0.3"
 python-dotenv = "*"
 
 [tool.poetry.scripts]
